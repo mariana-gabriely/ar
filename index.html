@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu AR</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: #121212; /* Cinza quase preto (Flat) */
+            color: #e0e0e0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 320px; /* Largura controlada e compacta */
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 1.4rem;
+            margin: 0 0 10px 0;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 0.9rem;
+            color: #888;
+            margin: 0 0 25px 0;
+            line-height: 1.5;
+        }
+
+        /* Botão Sólido e Simples */
+        .btn-start {
+            display: block;
+            width: 100%;
+            background-color: #ff6b6b;
+            color: white;
+            text-decoration: none;
+            padding: 12px 0;
+            border-radius: 6px; /* Cantos levemente arredondados */
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background 0.2s;
+        }
+
+        .btn-start:hover {
+            background-color: #fa5252;
+        }
+
+        .footer-links {
+            margin-top: 25px;
+            font-size: 0.75rem;
+            color: #555;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+        }
+
+        .footer-links a {
+            color: #888;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+        
+        .footer-links a:hover {
+            color: #ccc;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Menu AR</h1>
+        <p>
+            Experiência interativa de cardápio 3D.
+            Alterne entre marcadores para ver Pratos ou Sobremesas.
+        </p>
+
+        <a href="ar.html" class="btn-start">Iniciar Câmera</a>
+
+        <div class="footer-links">
+            Precisa dos marcadores? <br>
+            <a href="https://raw.githubusercontent.com/AR-js-org/AR.js/master/data/images/hiro.png" target="_blank">Baixar Hiro</a> • 
+            <a href="https://raw.githubusercontent.com/AR-js-org/AR.js/master/data/images/kanji.png" target="_blank">Baixar Kanji</a>
+        </div>
+    </div>
+
+</body>
+</html>     
